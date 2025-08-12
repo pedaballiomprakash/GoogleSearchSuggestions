@@ -1,0 +1,17 @@
+.suggestion-list {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.suggestion {
+  font-size: 14px;
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #64748b;
+}
+
+.arrow-img {
+  width: 24px;
+  height: 24px;
+}

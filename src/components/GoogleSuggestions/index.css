@@ -1,0 +1,45 @@
+.main-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.google-logo {
+  height: 15vh;
+  width: 30vw;
+  margin-bottom: 30px;
+}
+
+.suggestion-container {
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  background-size: cover;
+  padding-left: 12px;
+  padding-right: 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  min-width: 600px;
+  border-radius: 20px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  height: 30px;
+  width: 30px;
+  margin-right: 20px;
+}
+
+.search-input {
+  color: #bfbfbf;
+  font-family: 'Open Sans';
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  width: 90%;
+}
